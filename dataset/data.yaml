@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['gloves', 'no_gloves']
+
+roboflow:
+  workspace: utkarsh-srivastava-o1ucd
+  project: gloves-and-bare-hands-detection-csfqt
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/utkarsh-srivastava-o1ucd/gloves-and-bare-hands-detection-csfqt/dataset/1

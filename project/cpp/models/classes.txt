@@ -1,0 +1,2 @@
+gloves
+no_gloves
